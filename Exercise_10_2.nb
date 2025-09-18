@@ -1,0 +1,2064 @@
+(* Content-type: application/vnd.wolfram.cdf.text *)
+
+(*** Wolfram CDF File ***)
+(* http://www.wolfram.com/cdf *)
+
+(* CreatedBy='Wolfram 14.2' *)
+
+(*************************************************************************)
+(*                                                                       *)
+(*                                                                       *)
+(*  This file was created under the Wolfram Enterprise licensing terms.  *)
+(*                                                                       *)
+(*       For additional information concerning CDF licensing see:        *)
+(*                                                                       *)
+(*        www.wolfram.com/cdf/adopting-cdf/licensing-options.html        *)
+(*                                                                       *)
+(*                                                                       *)
+(*                                                                       *)
+(*************************************************************************)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[      1060,         20]
+NotebookDataLength[     73365,       2043]
+NotebookOptionsPosition[     68085,       1944]
+NotebookOutlinePosition[     68509,       1961]
+CellTagsIndexPosition[     68466,       1958]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+  "Import", 
+   "[", "\"\<https://raw.githubusercontent.com/FeynCalc/feyncalc/master/\
+install.m\>\"", "]"}], ";"}]], "Input",
+ CellChangeTimes->{{3.958205052600666*^9, 3.958205052601206*^9}, {
+   3.958280366673687*^9, 3.95828036740695*^9}, 3.958282106800308*^9},
+ CellLabel->
+  "In[172]:=",ExpressionUUID->"65df6d69-a32e-8649-a0f8-166c6dbed004"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["\<\"Welcome to the automatic FeynCalc installer brought to you \
+by the FeynCalc developer team!\"\>"], "Print",
+ CellChangeTimes->{3.958205059434742*^9, 3.958280327885828*^9, 
+  3.9582803702106247`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[172]:=",ExpressionUUID->"b3ab23af-e11f-1547-\
+a83d-4db45e875df6"],
+
+Cell[BoxData["\<\" \[Bullet] To install the current stable version of \
+FeynCalc (recommended for productive use), please evaluate\"\>"], "Print",
+ CellChangeTimes->{3.958205059434742*^9, 3.958280327885828*^9, 
+  3.9582803702174664`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[172]:=",ExpressionUUID->"b750eb8e-ae14-5c45-\
+a16b-11aa4c217105"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"\\t\"\>", "\[InvisibleSpace]", 
+   InterpretationBox[Cell[
+    "InstallFeynCalc[]", "Code",ExpressionUUID->
+     "7cd2ea5d-b28e-3146-8678-d7329962d70e"],
+    TextCell["InstallFeynCalc[]", "Code"]]}],
+  SequenceForm["\t", 
+   TextCell["InstallFeynCalc[]", "Code"]],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.958205059434742*^9, 3.958280327885828*^9, 
+  3.9582803702321224`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[172]:=",ExpressionUUID->"9a91b87b-a80c-bb49-\
+85e4-7efe731c99d9"],
+
+Cell[BoxData["\<\" \[Bullet] To install the development version of FeynCalc \
+(only for experts or beta testers), please evaluate \"\>"], "Print",
+ CellChangeTimes->{3.958205059434742*^9, 3.958280327885828*^9, 
+  3.9582803702614365`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[172]:=",ExpressionUUID->"124b2813-1067-364e-\
+bea3-c5578d405f66"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"\\t\"\>", "\[InvisibleSpace]", 
+   InterpretationBox[Cell[
+    "InstallFeynCalc[InstallFeynCalcDevelopmentVersion->True]", "Code",
+     ExpressionUUID->"ba3ad95f-315a-9243-b03f-50674b88fd70"],
+    TextCell[
+    "InstallFeynCalc[InstallFeynCalcDevelopmentVersion->True]", "Code"]]}],
+  SequenceForm["\t", 
+   TextCell[
+   "InstallFeynCalc[InstallFeynCalcDevelopmentVersion->True]", "Code"]],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.958205059434742*^9, 3.958280327885828*^9, 
+  3.958280370291727*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[172]:=",ExpressionUUID->"27bcfd3f-475c-ff4c-\
+942c-69dc422ea414"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", 
+  RowBox[{"InstallFeynCalc", "[", "]"}]}]], "Input",
+ CellChangeTimes->{{3.9582821163235188`*^9, 3.958282116711622*^9}},
+ CellLabel->
+  "In[175]:=",ExpressionUUID->"7a16733d-22d7-8243-bafc-ddeb5ee2c96d"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+Downloading FeynCalc from \
+https://github.com/FeynCalc/feyncalc/archive/hotfix-stable.zip ...done! 
+FeynCalc zip file was saved to \
+C:\\Users\\qq290\\AppData\\Local\\Temp\\m-66e8e42e-e244-42be-92ec-a371d276578f.
+Extracting FeynCalc zip file to \
+C:\\Users\\qq290\\AppData\\Local\\Temp\\m-66e8e42e-e244-42be-92ec-\
+a371d276578f.dir ...done! 
+Checking the directory structure...done! 
+Copying FeynCalc to C:\\Users\\qq290\\AppData\\Roaming\\Wolfram\\Applications\
+\\FeynCalc ...done! 
+Setting up the format type of new output cells ... done! 
+Creating the configuration file ... done! 
+Downloading FeynArts from \
+https://github.com/FeynCalc/feynarts-mirror/archive/master.zip ...done! 
+FeynArts zip file was saved to \
+C:\\Users\\qq290\\AppData\\Local\\Temp\\m-9cf34f6b-1812-48d1-8940-4986766cd7a1.
+Extracting FeynArts zip file to \
+C:\\Users\\qq290\\AppData\\Roaming\\Wolfram\\Applications\\FeynCalc\\FeynArts \
+...done! 
+Copying FeynArts to C:\\Users\\qq290\\AppData\\Roaming\\Wolfram\\Applications\
+\\FeynCalc\\FeynArts ...done! 
+
+Installation complete! Loading FeynCalc ... 
+Successfully patched FeynArts.\
+\>", "Print",
+ CellChangeTimes->{3.958282131967451*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[175]:=",ExpressionUUID->"3ba5e8ad-ffc0-5145-\
+b702-a16dd5cdb064"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   StyleBox["\<\"FeynCalc \"\>", "Text",
+    StripOnInput->False,
+    FontWeight->Bold], "\[InvisibleSpace]", 
+   StyleBox["\<\"10.1.0 (stable version). For help, use the \"\>", "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox[
+    TagBox[
+     ButtonBox[
+      RowBox[{
+       RowBox[{"online", " ", "documentation"}], ","}],
+      BaseStyle->"Hyperlink",
+      ButtonData:>{
+        URL["https://feyncalc.github.io/referenceDev"], None},
+      ButtonNote->"https://feyncalc.github.io/referenceDev"],
+     DisplayForm], "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox["\<\" visit the \"\>", "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox[
+    TagBox[
+     ButtonBox["forum",
+      BaseStyle->"Hyperlink",
+      ButtonData:>{
+        URL["https://github.com/FeynCalc/feyncalc/discussions"], None},
+      ButtonNote->"https://github.com/FeynCalc/feyncalc/discussions/"],
+     DisplayForm], "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox["\<\" and have a look at the supplied \"\>", "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox[
+    TagBox[
+     ButtonBox[
+      RowBox[{"examples", "."}],
+      BaseStyle->"Hyperlink",
+      ButtonFunction:>SystemOpen[
+        FileNameJoin[{FeynCalc`$FeynCalcDirectory, "Examples"}]],
+      Evaluator->Automatic,
+      Method->"Preemptive"],
+     DisplayForm], "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox["\<\" The PDF-version of the manual can be downloaded \"\>", 
+    "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox[
+    TagBox[
+     ButtonBox[
+      RowBox[{"here", "."}],
+      BaseStyle->"Hyperlink",
+      ButtonData:>{
+        URL[
+        "https://github.com/FeynCalc/feyncalc-manual/releases/download/dev-\
+manual/FeynCalcManual.pdf"], None},
+      ButtonNote->
+       "https://github.com/FeynCalc/feyncalc-manual/releases/download/dev-\
+manual/FeynCalcManual.pdf"],
+     DisplayForm], "Text",
+    StripOnInput->False]}],
+  SequenceForm[
+   Style["FeynCalc ", "Text", Bold], 
+   Style["10.1.0 (stable version). For help, use the ", "Text"], 
+   Style[
+    DisplayForm[
+     ButtonBox["online documentation,", ButtonData :> {
+        URL["https://feyncalc.github.io/referenceDev"], None}, BaseStyle -> 
+      "Hyperlink", ButtonNote -> "https://feyncalc.github.io/referenceDev"]], 
+    "Text"], 
+   Style[" visit the ", "Text"], 
+   Style[
+    DisplayForm[
+     ButtonBox["forum", ButtonData :> {
+        URL["https://github.com/FeynCalc/feyncalc/discussions"], None}, 
+      BaseStyle -> "Hyperlink", ButtonNote -> 
+      "https://github.com/FeynCalc/feyncalc/discussions/"]], "Text"], 
+   Style[" and have a look at the supplied ", "Text"], 
+   Style[
+    DisplayForm[
+     ButtonBox[
+     "examples.", BaseStyle -> "Hyperlink", ButtonFunction :> SystemOpen[
+        FileNameJoin[{FeynCalc`$FeynCalcDirectory, "Examples"}]], Evaluator -> 
+      Automatic, Method -> "Preemptive"]], "Text"], 
+   Style[" The PDF-version of the manual can be downloaded ", "Text"], 
+   Style[
+    DisplayForm[
+     ButtonBox["here.", ButtonData :> {
+        URL[
+        "https://github.com/FeynCalc/feyncalc-manual/releases/download/dev-\
+manual/FeynCalcManual.pdf"], None}, BaseStyle -> "Hyperlink", ButtonNote -> 
+      "https://github.com/FeynCalc/feyncalc-manual/releases/download/dev-\
+manual/FeynCalcManual.pdf"]], "Text"]],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9582822090400925`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[175]:=",ExpressionUUID->"c4ac5ecb-ca1f-464c-\
+b47a-770252d46bcf"],
+
+Cell[BoxData[
+ StyleBox["\<\"If you use FeynCalc in your research, please evaluate \
+FeynCalcHowToCite[] to learn how to cite this software.\"\>", "Text",
+  StripOnInput->False]], "Print",
+ CellChangeTimes->{3.958282209046934*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[175]:=",ExpressionUUID->"16691336-c9ab-7141-\
+b35a-3083072c8945"],
+
+Cell[BoxData[
+ StyleBox["\<\"Please keep in mind that the proper academic attribution of \
+our work is crucial to ensure the future development of this package!\"\>", 
+  "Text",
+  StripOnInput->False,
+  FontSlant->Italic]], "Print",
+ CellChangeTimes->{3.9582822090606136`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[175]:=",ExpressionUUID->"40942206-b01f-284a-\
+9d96-a8b871d6b937"]
+}, Open  ]],
+
+Cell[BoxData[
+ TemplateBox[{
+  "F", "shdw", 
+   "\"\:7b26\:53f7 \\!\\(\\*RowBox[{\\\"\\\\\\\"F\\\\\\\"\\\"}]\\) \:51fa\
+\:73b0\:5728\:591a\:4e2a\:4e0a\:4e0b\:6587 \\!\\(\\*RowBox[{\\\"{\\\", \
+RowBox[{\\\"\\\\\\\"FeynArts`\\\\\\\"\\\", \\\",\\\", \\\"\\\\\\\"Global`\\\\\
+\\\"\\\"}], \\\"}\\\"}]\\) \:4e2d\:ff1b\:4e0a\:4e0b\:6587 \\!\\(\\*RowBox[{\\\
+\"\\\\\\\"FeynArts`\\\\\\\"\\\"}]\\) \:4e2d\:7684\:5b9a\:4e49\:53ef\:80fd\
+\:906e\:853d\:6216\:8005\:88ab\:5176\:4ed6\:5b9a\:4e49\:906e\:853d.\"", 2, 
+   175, 6, 34297953303525344192, "Local", "FeynArts`F"},
+  "MessageTemplate2",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9582822105302296`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[175]:=",ExpressionUUID->"f2ec3066-67cb-eb4a-\
+9c7c-d56c1cfdaf98"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "G", "shdw", 
+   "\"\:7b26\:53f7 \\!\\(\\*RowBox[{\\\"\\\\\\\"G\\\\\\\"\\\"}]\\) \:51fa\
+\:73b0\:5728\:591a\:4e2a\:4e0a\:4e0b\:6587 \\!\\(\\*RowBox[{\\\"{\\\", \
+RowBox[{\\\"\\\\\\\"FeynArts`\\\\\\\"\\\", \\\",\\\", \\\"\\\\\\\"Global`\\\\\
+\\\"\\\"}], \\\"}\\\"}]\\) \:4e2d\:ff1b\:4e0a\:4e0b\:6587 \\!\\(\\*RowBox[{\\\
+\"\\\\\\\"FeynArts`\\\\\\\"\\\"}]\\) \:4e2d\:7684\:5b9a\:4e49\:53ef\:80fd\
+\:906e\:853d\:6216\:8005\:88ab\:5176\:4ed6\:5b9a\:4e49\:906e\:853d.\"", 2, 
+   175, 7, 34297953303525344192, "Local", "FeynArts`G"},
+  "MessageTemplate2",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.958282210558567*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[175]:=",ExpressionUUID->"a3d47efb-4699-2940-\
+b37d-ec0d53110304"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   StyleBox["\<\"FeynArts \"\>", "Text",
+    StripOnInput->False,
+    FontWeight->Bold], "\[InvisibleSpace]", 
+   StyleBox["\<\"3.12 (27 Mar 2025) patched for use with FeynCalc, for \
+documentation see the \"\>", "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox[
+    TagBox[
+     ButtonBox["manual",
+      BaseStyle->"Hyperlink",
+      ButtonFunction:>SystemOpen[
+        First[
+         FileNames[{"*.pdf", "*.PDF"}, 
+          FileNameJoin[{FeynCalc`$FeynArtsDirectory, "manual"}]]]],
+      Evaluator->Automatic,
+      Method->"Preemptive"],
+     DisplayForm], "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox["\<\" or visit \"\>", "Text",
+    StripOnInput->False], "\[InvisibleSpace]", 
+   StyleBox[
+    TagBox[
+     ButtonBox[
+      RowBox[{"www", ".", "feynarts", ".", "de", "."}],
+      BaseStyle->"Hyperlink",
+      ButtonData:>{
+        URL["http://www.feynarts.de/"], None},
+      ButtonNote->"www.feynarts.de/"],
+     DisplayForm], "Text",
+    StripOnInput->False]}],
+  SequenceForm[
+   Style["FeynArts ", "Text", Bold], 
+   Style["3.12 (27 Mar 2025) patched for use with FeynCalc, for documentation \
+see the ", "Text"], 
+   Style[
+    DisplayForm[
+     ButtonBox[
+     "manual", BaseStyle -> "Hyperlink", ButtonFunction :> SystemOpen[
+        First[
+         FileNames[{"*.pdf", "*.PDF"}, 
+          FileNameJoin[{FeynCalc`$FeynArtsDirectory, "manual"}]]]], Evaluator -> 
+      Automatic, Method -> "Preemptive"]], "Text"], 
+   Style[" or visit ", "Text"], 
+   Style[
+    DisplayForm[
+     ButtonBox["www.feynarts.de.", ButtonData :> {
+        URL["http://www.feynarts.de/"], None}, BaseStyle -> "Hyperlink", 
+      ButtonNote -> "www.feynarts.de/"]], "Text"]],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9582822106304703`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[175]:=",ExpressionUUID->"70f0a40c-14d5-4048-\
+82c8-ea3975d3151a"],
+
+Cell[BoxData[
+ StyleBox["\<\"If you use FeynArts in your research, please cite\"\>", "Text",
+  StripOnInput->False]], "Print",
+ CellChangeTimes->{3.9582822106382885`*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[175]:=",ExpressionUUID->"130be6d8-cc59-db4e-\
+8fe2-45eb7d1bdfcf"],
+
+Cell[BoxData[
+ StyleBox["\<\" \[Bullet] T. Hahn, Comput. Phys. Commun., 140, 418-431, 2001, \
+arXiv:hep-ph/0012260\"\>", "Text",
+  StripOnInput->False]], "Print",
+ CellChangeTimes->{3.958282210666155*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[175]:=",ExpressionUUID->"b2f4945b-2797-2249-\
+848c-100c5daaed75"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"ClearAll", "[", "l", "]"}], "\[IndentingNewLine]", 
+ RowBox[{"DiracSimplify", "[", 
+  RowBox[{"DiracTrace", "[", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"GSD", "[", "l", "]"}], "-", 
+      RowBox[{"x", " ", 
+       RowBox[{"GSD", "[", "p", "]"}]}], "+", "M"}], ")"}], ".", 
+    RowBox[{"GAD", "[", "5", "]"}], ".", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"GSD", "[", "l", "]"}], "+", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "-", "x"}], ")"}], 
+       RowBox[{"GSD", "[", "p", "]"}]}], "+", "M"}], ")"}], ".", 
+    RowBox[{"GAD", "[", "5", "]"}]}], "]"}], "]"}]}], "Input",
+ CellChangeTimes->{{3.958205433195759*^9, 3.9582055309830475`*^9}, {
+   3.9582057727416153`*^9, 3.9582058440997314`*^9}, {3.9582058741658726`*^9, 
+   3.958205875119259*^9}, {3.958207746972639*^9, 3.958207774113222*^9}, {
+   3.9582820738966866`*^9, 3.9582820852341633`*^9}, 3.958282230392662*^9, {
+   3.9582859756298122`*^9, 3.9582859794694653`*^9}, {3.958286140834242*^9, 
+   3.9582861858139*^9}},
+ CellLabel->
+  "In[196]:=",ExpressionUUID->"d26dd2f6-0c24-a54f-92d2-1c0944500efe"],
+
+Cell[BoxData[
+ FormBox[
+  RowBox[{
+   RowBox[{"8", " ", "x", " ", 
+    RowBox[{"(", 
+     RowBox[{
+      FormBox[
+       FormBox["l",
+        TraditionalForm],
+       TraditionalForm], 
+      FormBox["\<\"\[CenterDot]\"\>",
+       TraditionalForm], 
+      FormBox[
+       FormBox["p",
+        TraditionalForm],
+       TraditionalForm]}], ")"}]}], "-", 
+   RowBox[{"4", " ", 
+    RowBox[{"(", 
+     RowBox[{
+      FormBox[
+       FormBox["l",
+        TraditionalForm],
+       TraditionalForm], 
+      FormBox["\<\"\[CenterDot]\"\>",
+       TraditionalForm], 
+      FormBox[
+       FormBox["p",
+        TraditionalForm],
+       TraditionalForm]}], ")"}]}], "-", 
+   RowBox[{"4", " ", 
+    SuperscriptBox[
+     FormBox[
+      FormBox["l",
+       TraditionalForm],
+      TraditionalForm], "2"]}], "+", 
+   RowBox[{"4", " ", 
+    SuperscriptBox["M", "2"]}], "-", 
+   RowBox[{"4", " ", 
+    SuperscriptBox[
+     FormBox[
+      FormBox["p",
+       TraditionalForm],
+      TraditionalForm], "2"], " ", 
+    SuperscriptBox["x", "2"]}], "+", 
+   RowBox[{"4", " ", 
+    SuperscriptBox[
+     FormBox[
+      FormBox["p",
+       TraditionalForm],
+      TraditionalForm], "2"], " ", "x"}]}], TraditionalForm]], "Output",
+ CellChangeTimes->{
+  3.9582054710134525`*^9, 3.9582055312085457`*^9, {3.958205804073551*^9, 
+   3.958205844429262*^9}, 3.958205875610897*^9, {3.9582077524458485`*^9, 
+   3.958207775873432*^9}, 3.9582820857722855`*^9, {3.9582822251470985`*^9, 
+   3.958282232412285*^9}, 3.958285980058069*^9, 3.958286190057644*^9},
+ CellLabel->
+  "Out[197]=",ExpressionUUID->"8996deda-39de-524a-91e6-97862de18658"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"l", "^", 
+     RowBox[{"(", 
+      RowBox[{"d", "+", "1"}], ")"}]}], "/", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"l", "^", "2"}], "+", "Delta"}], ")"}], "^", "2"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "Infinity"}], "}"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"l", "^", 
+     RowBox[{"(", 
+      RowBox[{"d", "-", "1"}], ")"}]}], "/", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"l", "^", "2"}], "+", "Delta"}], ")"}], "^", "2"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "Infinity"}], "}"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.9582823942450123`*^9, 3.958282458803957*^9}, {
+  3.9582827032557335`*^9, 3.958282761367676*^9}, {3.9582863696481457`*^9, 
+  3.9582863745553246`*^9}},
+ CellLabel->
+  "In[198]:=",ExpressionUUID->"1ee7893e-6189-8e4f-847c-e97371202289"],
+
+Cell[BoxData[
+ FormBox[
+  TemplateBox[{
+    RowBox[{
+      FractionBox["1", "4"], " ", "\[Pi]", " ", "d", " ", 
+      SuperscriptBox["Delta", 
+       RowBox[{
+         FractionBox["d", "2"], "-", "1"}]], " ", 
+      RowBox[{"csc", "(", 
+        FractionBox[
+         RowBox[{"\[Pi]", " ", "d"}], "2"], ")"}]}], 
+    InterpretationBox[
+     DynamicModuleBox[{Typeset`open = False}, 
+      TemplateBox[{"Expression", 
+        StyleBox[
+         TagBox[
+          TooltipBox["\"condition\"", 
+           TagBox[
+            RowBox[{
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], "<", "2"}], "\[And]", 
+              RowBox[{"(", 
+                RowBox[{
+                  RowBox[{
+                    RowBox[{"Re", "(", "Delta", ")"}], "\[GreaterEqual]", 
+                    "0"}], "\[Or]", 
+                  RowBox[{"Delta", "\[NotElement]", 
+                    TemplateBox[{}, "Reals"]}]}], ")"}], "\[And]", 
+              RowBox[{
+                RowBox[{
+                  RowBox[{"(", 
+                    RowBox[{"d", "+", "2"}], ")"}], " ", 
+                  RowBox[{"arg", "(", 
+                    FractionBox["1", "Delta"], ")"}]}], "\[LessEqual]", 
+                RowBox[{"2", " ", "\[Pi]"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], ">", 
+                RowBox[{"-", "2"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", 
+                  SqrtBox["Delta"], ")"}], ">", "0"}]}], Short[#, 7]& ]], 
+          Annotation[#, 
+           Short[
+            And[Re[$CellContext`d] < 2, 
+             Or[Re[$CellContext`Delta] >= 0, 
+              NotElement[$CellContext`Delta, Reals]], (2 + $CellContext`d) 
+              Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > -2, 
+             Re[$CellContext`Delta^Rational[1, 2]] > 0], 7], "Tooltip"]& ], 
+         "IconizedCustomName", StripOnInput -> False], 
+        GridBox[{{
+           RowBox[{
+             TagBox["\"Head: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["And", "IconizedItem"]}]}, {
+           RowBox[{
+             TagBox["\"Byte count: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["1160", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+         "Column", 
+         GridBoxItemSize -> {
+          "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}], 
+        Dynamic[Typeset`open]}, "IconizedObject"]], 
+     And[Re[$CellContext`d] < 2, 
+      Or[Re[$CellContext`Delta] >= 0, 
+       NotElement[$CellContext`Delta, Reals]], (2 + $CellContext`d) 
+       Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > -2, 
+      Re[$CellContext`Delta^Rational[1, 2]] > 0], SelectWithContents -> True, 
+     Selectable -> False]},
+   "ConditionalExpression"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.958282464676359*^9, 3.9582827708704395`*^9, 
+  3.9582864381482697`*^9},
+ CellLabel->
+  "Out[198]=",ExpressionUUID->"ccee0f8c-bc60-a444-ba1f-57f18bf56ec6"],
+
+Cell[BoxData[
+ FormBox[
+  TemplateBox[{
+    RowBox[{
+      RowBox[{"-", 
+        FractionBox["1", "4"]}], " ", "\[Pi]", " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "2"}], ")"}], " ", 
+      SuperscriptBox["Delta", 
+       RowBox[{
+         FractionBox["d", "2"], "-", "2"}]], " ", 
+      RowBox[{"csc", "(", 
+        FractionBox[
+         RowBox[{"\[Pi]", " ", "d"}], "2"], ")"}]}], 
+    InterpretationBox[
+     DynamicModuleBox[{Typeset`open = False}, 
+      TemplateBox[{"Expression", 
+        StyleBox[
+         TagBox[
+          TooltipBox["\"condition\"", 
+           TagBox[
+            RowBox[{
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], "<", "4"}], "\[And]", 
+              RowBox[{"(", 
+                RowBox[{
+                  RowBox[{
+                    RowBox[{"Re", "(", "Delta", ")"}], "\[GreaterEqual]", 
+                    "0"}], "\[Or]", 
+                  RowBox[{"Delta", "\[NotElement]", 
+                    TemplateBox[{}, "Reals"]}]}], ")"}], "\[And]", 
+              RowBox[{
+                RowBox[{"d", " ", 
+                  RowBox[{"arg", "(", 
+                    FractionBox["1", "Delta"], ")"}]}], "\[LessEqual]", 
+                RowBox[{"2", " ", "\[Pi]"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], ">", "0"}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", 
+                  SqrtBox["Delta"], ")"}], ">", "0"}]}], Short[#, 7]& ]], 
+          Annotation[#, 
+           Short[
+            And[Re[$CellContext`d] < 4, 
+             Or[Re[$CellContext`Delta] >= 0, 
+              NotElement[$CellContext`Delta, Reals]], $CellContext`d 
+              Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > 0, 
+             Re[$CellContext`Delta^Rational[1, 2]] > 0], 7], "Tooltip"]& ], 
+         "IconizedCustomName", StripOnInput -> False], 
+        GridBox[{{
+           RowBox[{
+             TagBox["\"Head: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["And", "IconizedItem"]}]}, {
+           RowBox[{
+             TagBox["\"Byte count: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["1088", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+         "Column", 
+         GridBoxItemSize -> {
+          "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}], 
+        Dynamic[Typeset`open]}, "IconizedObject"]], 
+     And[Re[$CellContext`d] < 4, 
+      Or[Re[$CellContext`Delta] >= 0, 
+       NotElement[$CellContext`Delta, Reals]], $CellContext`d 
+       Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > 0, 
+      Re[$CellContext`Delta^Rational[1, 2]] > 0], SelectWithContents -> True, 
+     Selectable -> False]},
+   "ConditionalExpression"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.958282464676359*^9, 3.9582827708704395`*^9, 
+  3.9582864470031776`*^9},
+ CellLabel->
+  "Out[199]=",ExpressionUUID->"29be28d9-b57a-1347-8591-e773351a9b39"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"Pi", "/", "4"}], " ", "d", " ", 
+     RowBox[{"Delta", "^", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"d", "/", "2"}], "-", "1"}], ")"}]}], 
+     RowBox[{"Csc", "[", 
+      RowBox[{"Pi", " ", 
+       RowBox[{"d", "/", "2"}]}], "]"}], "2", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"Pi", "^", 
+        RowBox[{"(", 
+         RowBox[{"d", "/", "2"}], ")"}]}], "/", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"2", "Pi"}], ")"}], "^", "d"}]}], "/", 
+      RowBox[{"Gamma", "[", 
+       RowBox[{"d", "/", "2"}], "]"}]}], "I", " ", "4", 
+     RowBox[{"g", "^", "2"}]}], "-", 
+    RowBox[{
+     RowBox[{"Pi", "/", "4"}], " ", 
+     RowBox[{"(", 
+      RowBox[{"d", "-", "2"}], ")"}], " ", 
+     RowBox[{"Delta", "^", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"d", "/", "2"}], "-", "2"}], ")"}]}], 
+     RowBox[{"Csc", "[", 
+      RowBox[{"Pi", " ", 
+       RowBox[{"d", "/", "2"}]}], "]"}], "2", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"Pi", "^", 
+        RowBox[{"(", 
+         RowBox[{"d", "/", "2"}], ")"}]}], "/", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"2", "Pi"}], ")"}], "^", "d"}]}], "/", 
+      RowBox[{"Gamma", "[", 
+       RowBox[{"d", "/", "2"}], "]"}]}], " ", "I", " ", "4", 
+     RowBox[{"g", "^", "2"}], 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"M", "^", "2"}], "+", 
+       RowBox[{"x", 
+        RowBox[{"(", 
+         RowBox[{"1", "-", "x"}], ")"}], 
+        RowBox[{"p", "^", "2"}]}]}], ")"}]}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"d", ",", "4", ",", 
+     RowBox[{"-", "1"}]}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.9582827803874855`*^9, 3.9582828675513096`*^9}, {
+  3.958285727448654*^9, 3.9582857595096684`*^9}, {3.9582864972910194`*^9, 
+  3.958286578170767*^9}, {3.958286612195547*^9, 3.9582866194349804`*^9}, {
+  3.958290725352236*^9, 3.9582907307982845`*^9}, {3.958291331477541*^9, 
+  3.9582913396663666`*^9}},
+ CellLabel->
+  "In[206]:=",ExpressionUUID->"35f04b81-d889-9c48-9c1c-8b38aea1139a"],
+
+Cell[BoxData[
+ FormBox[
+  InterpretationBox[
+   RowBox[{
+    FractionBox[
+     RowBox[{"\[ImaginaryI]", " ", 
+      SuperscriptBox["g", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"2", " ", "Delta"}], "-", 
+        SuperscriptBox["M", "2"], "+", 
+        RowBox[{
+         SuperscriptBox["p", "2"], " ", 
+         SuperscriptBox["x", "2"]}], "-", 
+        RowBox[{
+         SuperscriptBox["p", "2"], " ", "x"}]}], ")"}]}], 
+     RowBox[{"2", " ", 
+      SuperscriptBox["\[Pi]", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{"d", "-", "4"}], ")"}]}]], "+", 
+    InterpretationBox[
+     RowBox[{"O", "(", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}], "0"], ")"}],
+     SeriesData[$CellContext`d, 4, {}, -1, 0, 1],
+     Editable->False]}],
+   SeriesData[$CellContext`d, 4, {Complex[0, 
+       Rational[1, 2]] $CellContext`g^2 
+     Pi^(-2) (2 $CellContext`Delta - $CellContext`M^2 - $CellContext`p^2 \
+$CellContext`x + $CellContext`p^2 $CellContext`x^2)}, -1, 0, 1],
+   Editable->False], TraditionalForm]], "Output",
+ CellChangeTimes->{{3.958282861688425*^9, 3.958282867913393*^9}, {
+   3.95828573073777*^9, 3.958285760700802*^9}, 3.9582866225443916`*^9, 
+   3.958290731314728*^9, 3.9582913403103027`*^9},
+ CellLabel->
+  "Out[206]=",ExpressionUUID->"51dc9304-658e-3c4f-8b5b-e21614f4303d"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{"x", 
+    RowBox[{"(", 
+     RowBox[{"1", "-", "x"}], ")"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", ",", "0", ",", "1"}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.958283379690464*^9, 3.958283382143936*^9}, {
+  3.9582835777971535`*^9, 3.958283582331154*^9}},
+ CellLabel->
+  "In[184]:=",ExpressionUUID->"16282669-19af-474f-8466-5917da22022e"],
+
+Cell[BoxData[
+ FormBox[
+  FractionBox["1", "6"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.958283582911913*^9},
+ CellLabel->
+  "Out[184]=",ExpressionUUID->"5a800bce-8c50-8046-a163-2da225fe7d58"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"l", "^", 
+     RowBox[{"(", 
+      RowBox[{"d", "-", "1"}], ")"}]}], "/", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"l", "^", "2"}], "+", "Delta"}], ")"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "Infinity"}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.9582839836218395`*^9, 3.9582840042739697`*^9}, {
+  3.9582860282148266`*^9, 3.9582860288055897`*^9}},
+ CellLabel->
+  "In[194]:=",ExpressionUUID->"5d33bbba-b572-a547-8fc0-12b257908e53"],
+
+Cell[BoxData[
+ FormBox[
+  TemplateBox[{
+    RowBox[{
+      FractionBox["1", "2"], " ", "\[Pi]", " ", 
+      SuperscriptBox["Delta", 
+       RowBox[{
+         FractionBox["d", "2"], "-", "1"}]], " ", 
+      RowBox[{"csc", "(", 
+        FractionBox[
+         RowBox[{"\[Pi]", " ", "d"}], "2"], ")"}]}], 
+    RowBox[{
+      RowBox[{"d", "<", "2"}], "\[And]", 
+      RowBox[{"(", 
+        RowBox[{
+          RowBox[{
+            RowBox[{"Re", "(", "Delta", ")"}], "\[GreaterEqual]", "0"}], 
+          "\[Or]", 
+          RowBox[{"Delta", "\[NotElement]", 
+            TemplateBox[{}, "Reals"]}]}], ")"}], "\[And]", 
+      RowBox[{"d", ">", "0"}], "\[And]", 
+      RowBox[{
+        RowBox[{"Re", "(", 
+          SqrtBox["Delta"], ")"}], ">", "0"}]}]},
+   "ConditionalExpression"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.958284013437029*^9, 3.958286037955635*^9},
+ CellLabel->
+  "Out[194]=",ExpressionUUID->"41cec8c4-422d-0b41-a2cf-d023ecb8ec10"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"Pi", "/", "2"}], 
+    RowBox[{"Delta", "^", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"d", "/", "2"}], "-", "1"}], ")"}]}], 
+    RowBox[{"Csc", "[", 
+     RowBox[{"Pi", " ", 
+      RowBox[{"d", "/", "2"}]}], "]"}], "I", " ", "2", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"Pi", "^", 
+       RowBox[{"(", 
+        RowBox[{"d", "/", "2"}], ")"}]}], "/", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"2", "Pi"}], ")"}], "^", "d"}]}], "/", 
+     RowBox[{"Gamma", "[", 
+      RowBox[{"d", "/", "2"}], "]"}]}], 
+    RowBox[{"lambda", "/", "2"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"d", ",", "4", ",", 
+     RowBox[{"-", "1"}]}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.9582840363467865`*^9, 3.9582841228783245`*^9}, {
+  3.9582857645084553`*^9, 3.9582857662557125`*^9}, {3.9582858909349155`*^9, 
+  3.958285906159916*^9}, {3.9582860553827705`*^9, 3.9582860646877365`*^9}},
+ CellLabel->
+  "In[195]:=",ExpressionUUID->"771d0910-b05d-7748-9d23-f3a318bc4ef8"],
+
+Cell[BoxData[
+ FormBox[
+  InterpretationBox[
+   RowBox[{
+    FractionBox[
+     RowBox[{"\[ImaginaryI]", " ", "Delta", " ", "lambda"}], 
+     RowBox[{"16", " ", 
+      SuperscriptBox["\[Pi]", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{"d", "-", "4"}], ")"}]}]], "+", 
+    InterpretationBox[
+     RowBox[{"O", "(", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}], "0"], ")"}],
+     SeriesData[$CellContext`d, 4, {}, -1, 0, 1],
+     Editable->False]}],
+   SeriesData[$CellContext`d, 4, {Complex[0, 
+       Rational[1, 16]] $CellContext`Delta $CellContext`lambda Pi^(-2)}, -1, 
+    0, 1],
+   Editable->False], TraditionalForm]], "Output",
+ CellChangeTimes->{
+  3.9582841236982403`*^9, 3.9582857667785473`*^9, {3.9582858921281605`*^9, 
+   3.9582859066081543`*^9}, 3.958286065097908*^9},
+ CellLabel->
+  "Out[195]=",ExpressionUUID->"d6c86429-ec59-4e45-abb2-683370e27850"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"ClearAll", "[", "l", "]"}], "\[IndentingNewLine]", 
+ RowBox[{"DiracSimplify", "[", 
+  RowBox[{
+   RowBox[{"GAD", "[", "5", "]"}], ".", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{"GSD", "[", "l", "]"}], "+", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "-", "x"}], ")"}], 
+      RowBox[{"GSD", "[", "p", "]"}]}], "+", "M"}], ")"}], ".", 
+   RowBox[{"GAD", "[", "5", "]"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.958290130838133*^9, 3.958290134674181*^9}, {
+  3.9582901963405*^9, 3.9582902005047245`*^9}},
+ CellLabel->
+  "In[203]:=",ExpressionUUID->"4e98234d-82f3-c746-a6ef-719c0d4b2a1d"],
+
+Cell[BoxData[
+ FormBox[
+  RowBox[{
+   RowBox[{"-", 
+    RowBox[{"\[Gamma]", "\[CenterDot]", 
+     FormBox[
+      FormBox["l",
+       TraditionalForm],
+      TraditionalForm]}]}], "+", "M", "-", 
+   RowBox[{"\[Gamma]", "\[CenterDot]", 
+    FormBox[
+     FormBox["p",
+      TraditionalForm],
+     TraditionalForm]}], "+", 
+   RowBox[{"x", " ", 
+    RowBox[{"\[Gamma]", "\[CenterDot]", 
+     FormBox[
+      FormBox["p",
+       TraditionalForm],
+      TraditionalForm]}]}]}], TraditionalForm]], "Output",
+ CellChangeTimes->{3.958290171528633*^9, 3.9582902015557404`*^9},
+ CellLabel->
+  "Out[204]=",ExpressionUUID->"52371a50-ee2b-c646-aa4d-6d48a305eee0"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"-", "Pi"}], "/", "4"}], " ", 
+    RowBox[{"(", 
+     RowBox[{"d", "-", "2"}], ")"}], " ", 
+    RowBox[{"Delta", "^", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"d", "/", "2"}], "-", "2"}], ")"}]}], 
+    RowBox[{"Csc", "[", 
+     RowBox[{"Pi", " ", 
+      RowBox[{"d", "/", "2"}]}], "]"}], "2", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"Pi", "^", 
+       RowBox[{"(", 
+        RowBox[{"d", "/", "2"}], ")"}]}], "/", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"2", "Pi"}], ")"}], "^", "d"}]}], "/", 
+     RowBox[{"Gamma", "[", 
+      RowBox[{"d", "/", "2"}], "]"}]}], "I", 
+    RowBox[{"(", 
+     RowBox[{"-", 
+      RowBox[{"g", "^", "2"}]}], ")"}], 
+    RowBox[{"(", 
+     RowBox[{"M", "-", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "-", "x"}], ")"}], 
+       RowBox[{"GSD", "[", "p", "]"}]}]}], ")"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"d", ",", "4", ",", 
+     RowBox[{"-", "1"}]}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.9582913792448864`*^9, 3.958291383139778*^9}, {
+  3.9582914860004025`*^9, 3.9582915375062313`*^9}},
+ CellLabel->
+  "In[208]:=",ExpressionUUID->"8e4044e8-17b0-204f-bc24-85dc94987f40"],
+
+Cell[BoxData[
+ FormBox[
+  InterpretationBox[
+   RowBox[{
+    FractionBox[
+     RowBox[{"\[ImaginaryI]", " ", 
+      SuperscriptBox["g", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{"M", "-", 
+        FormBox[
+         RowBox[{"\[Gamma]", "\[CenterDot]", 
+          FormBox[
+           FormBox["p",
+            TraditionalForm],
+           TraditionalForm]}],
+         TraditionalForm], "+", 
+        RowBox[{"x", " ", 
+         FormBox[
+          RowBox[{"\[Gamma]", "\[CenterDot]", 
+           FormBox[
+            FormBox["p",
+             TraditionalForm],
+            TraditionalForm]}],
+          TraditionalForm]}]}], ")"}]}], 
+     RowBox[{"8", " ", 
+      SuperscriptBox["\[Pi]", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{"d", "-", "4"}], ")"}]}]], "+", 
+    InterpretationBox[
+     RowBox[{"O", "(", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}], "0"], ")"}],
+     SeriesData[$CellContext`d, 4, {}, -1, 0, 1],
+     Editable->False]}],
+   SeriesData[$CellContext`d, 4, {Complex[0, 
+       Rational[1, 8]] $CellContext`g^2 
+     Pi^(-2) ($CellContext`M - 
+      FeynCalc`GSD[$CellContext`p] + $CellContext`x 
+       FeynCalc`GSD[$CellContext`p])}, -1, 0, 1],
+   Editable->False], TraditionalForm]], "Output",
+ CellChangeTimes->{3.9582915069973087`*^9, 3.958291538571377*^9},
+ CellLabel->
+  "Out[208]=",ExpressionUUID->"2debc980-133f-8b41-8095-479026291abc"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"ClearAll", "[", "l", "]"}], "\[IndentingNewLine]", 
+ RowBox[{"DiracSimplify", "[", 
+  RowBox[{
+   RowBox[{"GAD", "[", "5", "]"}], ".", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{"GSD", "[", "l", "]"}], "+", 
+     RowBox[{"z", " ", 
+      RowBox[{"GSD", "[", "p", "]"}]}], "+", "M"}], ")"}], ".", 
+   RowBox[{"GAD", "[", "5", "]"}], ".", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{"GSD", "[", "l", "]"}], "+", 
+     RowBox[{"z", " ", 
+      RowBox[{"GSD", "[", "p", "]"}]}], "+", "M"}], ")"}], ".", 
+   RowBox[{"GAD", "[", "5", "]"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.9582937525937366`*^9, 3.9582937607771015`*^9}, {
+   3.9582940864876804`*^9, 3.958294139852276*^9}, {3.958294436434105*^9, 
+   3.9582944683079185`*^9}, {3.9582945713774776`*^9, 
+   3.9582945818027344`*^9}, {3.9582950837489033`*^9, 
+   3.9582951490249405`*^9}, {3.9582951947905025`*^9, 
+   3.9582952287040424`*^9}, {3.9582953305804024`*^9, 3.958295351889822*^9}, {
+   3.9582954569676476`*^9, 3.958295564969078*^9}, {3.9582956215792065`*^9, 
+   3.9582957424645767`*^9}, 3.9582958966474953`*^9, 3.9582959635431824`*^9, {
+   3.9582960067629776`*^9, 3.958296011423788*^9}},
+ CellLabel->
+  "In[240]:=",ExpressionUUID->"cea72aa6-3311-a349-8db9-8010f3fb4b5e"],
+
+Cell[BoxData[
+ FormBox[
+  RowBox[{
+   RowBox[{"-", 
+    RowBox[{
+     SuperscriptBox[
+      FormBox[
+       FormBox["l",
+        TraditionalForm],
+       TraditionalForm], "2"], " ", 
+     SuperscriptBox[
+      OverscriptBox["\[Gamma]", "_"], 
+      FormBox["5",
+       TraditionalForm]]}]}], "-", 
+   RowBox[{"z", " ", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"\[Gamma]", "\[CenterDot]", 
+       FormBox[
+        FormBox["l",
+         TraditionalForm],
+        TraditionalForm]}], ")"}], ".", 
+     RowBox[{"(", 
+      RowBox[{"\[Gamma]", "\[CenterDot]", 
+       FormBox[
+        FormBox["p",
+         TraditionalForm],
+        TraditionalForm]}], ")"}], ".", 
+     SuperscriptBox[
+      OverscriptBox["\[Gamma]", "_"], 
+      FormBox["5",
+       TraditionalForm]]}]}], "-", 
+   RowBox[{"z", " ", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"\[Gamma]", "\[CenterDot]", 
+       FormBox[
+        FormBox["p",
+         TraditionalForm],
+        TraditionalForm]}], ")"}], ".", 
+     RowBox[{"(", 
+      RowBox[{"\[Gamma]", "\[CenterDot]", 
+       FormBox[
+        FormBox["l",
+         TraditionalForm],
+        TraditionalForm]}], ")"}], ".", 
+     SuperscriptBox[
+      OverscriptBox["\[Gamma]", "_"], 
+      FormBox["5",
+       TraditionalForm]]}]}], "+", 
+   RowBox[{
+    SuperscriptBox["M", "2"], " ", 
+    SuperscriptBox[
+     OverscriptBox["\[Gamma]", "_"], 
+     FormBox["5",
+      TraditionalForm]]}], "-", 
+   RowBox[{
+    SuperscriptBox[
+     FormBox[
+      FormBox["p",
+       TraditionalForm],
+      TraditionalForm], "2"], " ", 
+    SuperscriptBox["z", "2"], " ", 
+    SuperscriptBox[
+     OverscriptBox["\[Gamma]", "_"], 
+     FormBox["5",
+      TraditionalForm]]}]}], TraditionalForm]], "Output",
+ CellChangeTimes->{
+  3.958294143877302*^9, 3.958294468929348*^9, 3.958294582616585*^9, 
+   3.958295097122671*^9, 3.9582951309376717`*^9, {3.958295210527693*^9, 
+   3.9582952292087555`*^9}, {3.958295336352415*^9, 3.9582953526444473`*^9}, {
+   3.958295459417156*^9, 3.9582954689015884`*^9}, {3.958295727109741*^9, 
+   3.9582957429119625`*^9}, 3.9582959093263016`*^9, 3.9582960118309517`*^9},
+ CellLabel->
+  "Out[241]=",ExpressionUUID->"85c57210-3d3e-ab48-b08d-0dd36d05eeac"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"l", "^", 
+     RowBox[{"(", 
+      RowBox[{"d", "+", "1"}], ")"}]}], "/", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"l", "^", "2"}], "+", "Delta"}], ")"}], "^", "3"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "Infinity"}], "}"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"l", "^", 
+     RowBox[{"(", 
+      RowBox[{"d", "-", "1"}], ")"}]}], "/", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"l", "^", "2"}], "+", "Delta"}], ")"}], "^", "3"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "Infinity"}], "}"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.9582964087715416`*^9, 3.9582964410989304`*^9}, {
+  3.958296530333599*^9, 3.958296544210823*^9}},
+ CellLabel->
+  "In[242]:=",ExpressionUUID->"8bbab962-b42d-6146-9fb0-0eb70675db39"],
+
+Cell[BoxData[
+ FormBox[
+  TemplateBox[{
+    RowBox[{
+      RowBox[{"-", 
+        FractionBox["1", "16"]}], " ", "\[Pi]", " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "2"}], ")"}], " ", "d", " ", 
+      SuperscriptBox["Delta", 
+       RowBox[{
+         FractionBox["d", "2"], "-", "2"}]], " ", 
+      RowBox[{"csc", "(", 
+        FractionBox[
+         RowBox[{"\[Pi]", " ", "d"}], "2"], ")"}]}], 
+    InterpretationBox[
+     DynamicModuleBox[{Typeset`open = False}, 
+      TemplateBox[{"Expression", 
+        StyleBox[
+         TagBox[
+          TooltipBox["\"condition\"", 
+           TagBox[
+            RowBox[{
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], "<", "4"}], "\[And]", 
+              RowBox[{"(", 
+                RowBox[{
+                  RowBox[{
+                    RowBox[{"Re", "(", "Delta", ")"}], "\[GreaterEqual]", 
+                    "0"}], "\[Or]", 
+                  RowBox[{"Delta", "\[NotElement]", 
+                    TemplateBox[{}, "Reals"]}]}], ")"}], "\[And]", 
+              RowBox[{
+                RowBox[{
+                  RowBox[{"(", 
+                    RowBox[{"d", "+", "2"}], ")"}], " ", 
+                  RowBox[{"arg", "(", 
+                    FractionBox["1", "Delta"], ")"}]}], "\[LessEqual]", 
+                RowBox[{"2", " ", "\[Pi]"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], ">", 
+                RowBox[{"-", "2"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", 
+                  SqrtBox["Delta"], ")"}], ">", "0"}]}], Short[#, 7]& ]], 
+          Annotation[#, 
+           Short[
+            And[Re[$CellContext`d] < 4, 
+             Or[Re[$CellContext`Delta] >= 0, 
+              NotElement[$CellContext`Delta, Reals]], (2 + $CellContext`d) 
+              Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > -2, 
+             Re[$CellContext`Delta^Rational[1, 2]] > 0], 7], "Tooltip"]& ], 
+         "IconizedCustomName", StripOnInput -> False], 
+        GridBox[{{
+           RowBox[{
+             TagBox["\"Head: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["And", "IconizedItem"]}]}, {
+           RowBox[{
+             TagBox["\"Byte count: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["1160", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+         "Column", 
+         GridBoxItemSize -> {
+          "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}], 
+        Dynamic[Typeset`open]}, "IconizedObject"]], 
+     And[Re[$CellContext`d] < 4, 
+      Or[Re[$CellContext`Delta] >= 0, 
+       NotElement[$CellContext`Delta, Reals]], (2 + $CellContext`d) 
+       Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > -2, 
+      Re[$CellContext`Delta^Rational[1, 2]] > 0], SelectWithContents -> True, 
+     Selectable -> False]},
+   "ConditionalExpression"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.9582965565645943`*^9},
+ CellLabel->
+  "Out[242]=",ExpressionUUID->"87090694-a82e-fc4e-8d5d-d42bddf41011"],
+
+Cell[BoxData[
+ FormBox[
+  TemplateBox[{
+    RowBox[{
+      FractionBox["1", "16"], " ", "\[Pi]", " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}], " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "2"}], ")"}], " ", 
+      SuperscriptBox["Delta", 
+       RowBox[{
+         FractionBox["d", "2"], "-", "3"}]], " ", 
+      RowBox[{"csc", "(", 
+        FractionBox[
+         RowBox[{"\[Pi]", " ", "d"}], "2"], ")"}]}], 
+    InterpretationBox[
+     DynamicModuleBox[{Typeset`open = False}, 
+      TemplateBox[{"Expression", 
+        StyleBox[
+         TagBox[
+          TooltipBox["\"condition\"", 
+           TagBox[
+            RowBox[{
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], "<", "6"}], "\[And]", 
+              RowBox[{"(", 
+                RowBox[{
+                  RowBox[{
+                    RowBox[{"Re", "(", "Delta", ")"}], "\[GreaterEqual]", 
+                    "0"}], "\[Or]", 
+                  RowBox[{"Delta", "\[NotElement]", 
+                    TemplateBox[{}, "Reals"]}]}], ")"}], "\[And]", 
+              RowBox[{
+                RowBox[{"d", " ", 
+                  RowBox[{"arg", "(", 
+                    FractionBox["1", "Delta"], ")"}]}], "\[LessEqual]", 
+                RowBox[{"2", " ", "\[Pi]"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], ">", "0"}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", 
+                  SqrtBox["Delta"], ")"}], ">", "0"}]}], Short[#, 7]& ]], 
+          Annotation[#, 
+           Short[
+            And[Re[$CellContext`d] < 6, 
+             Or[Re[$CellContext`Delta] >= 0, 
+              NotElement[$CellContext`Delta, Reals]], $CellContext`d 
+              Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > 0, 
+             Re[$CellContext`Delta^Rational[1, 2]] > 0], 7], "Tooltip"]& ], 
+         "IconizedCustomName", StripOnInput -> False], 
+        GridBox[{{
+           RowBox[{
+             TagBox["\"Head: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["And", "IconizedItem"]}]}, {
+           RowBox[{
+             TagBox["\"Byte count: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["1088", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+         "Column", 
+         GridBoxItemSize -> {
+          "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}], 
+        Dynamic[Typeset`open]}, "IconizedObject"]], 
+     And[Re[$CellContext`d] < 6, 
+      Or[Re[$CellContext`Delta] >= 0, 
+       NotElement[$CellContext`Delta, Reals]], $CellContext`d 
+       Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > 0, 
+      Re[$CellContext`Delta^Rational[1, 2]] > 0], SelectWithContents -> True, 
+     Selectable -> False]},
+   "ConditionalExpression"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.958296567173353*^9},
+ CellLabel->
+  "Out[243]=",ExpressionUUID->"ca383202-987c-a141-ba47-4cb4de98826e"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"-", "Pi"}], "/", "16"}], 
+    RowBox[{"(", 
+     RowBox[{"d", "-", "2"}], ")"}], "d", " ", 
+    RowBox[{"Delta", "^", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"d", "/", "2"}], "-", "2"}], ")"}]}], 
+    RowBox[{"Csc", "[", 
+     RowBox[{"Pi", " ", 
+      RowBox[{"d", "/", "2"}]}], "]"}], "2", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"Pi", "^", 
+       RowBox[{"(", 
+        RowBox[{"d", "/", "2"}], ")"}]}], "/", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"2", "Pi"}], ")"}], "^", "d"}]}], "/", 
+     RowBox[{"Gamma", "[", 
+      RowBox[{"d", "/", "2"}], "]"}]}], 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"-", "2"}], 
+      RowBox[{"g", "^", "3"}]}], ")"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"d", ",", "4", ",", 
+     RowBox[{"-", "1"}]}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.958296678503994*^9, 3.9582967946713657`*^9}},
+ CellLabel->
+  "In[246]:=",ExpressionUUID->"969a5ce8-41a1-484a-bd66-21298105e8b2"],
+
+Cell[BoxData[
+ FormBox[
+  InterpretationBox[
+   RowBox[{
+    FractionBox[
+     SuperscriptBox["g", "3"], 
+     RowBox[{"4", " ", 
+      SuperscriptBox["\[Pi]", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{"d", "-", "4"}], ")"}]}]], "+", 
+    InterpretationBox[
+     RowBox[{"O", "(", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}], "0"], ")"}],
+     SeriesData[$CellContext`d, 4, {}, -1, 0, 1],
+     Editable->False]}],
+   SeriesData[$CellContext`d, 4, {
+    Rational[1, 4] $CellContext`g^3 Pi^(-2)}, -1, 0, 1],
+   Editable->False], TraditionalForm]], "Output",
+ CellChangeTimes->{{3.958296774252899*^9, 3.958296795030077*^9}},
+ CellLabel->
+  "Out[246]=",ExpressionUUID->"bd0c17f3-4eb1-6b42-afc8-dfe90e984b7d"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{"Integrate", "[", 
+    RowBox[{"1", ",", 
+     RowBox[{"{", 
+      RowBox[{"y", ",", "0", ",", 
+       RowBox[{"1", "-", "x"}]}], "}"}]}], "]"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", ",", "0", ",", "1"}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.95829683841119*^9, 3.9582968604910393`*^9}},
+ CellLabel->
+  "In[247]:=",ExpressionUUID->"54cec28a-e9fc-704b-8a95-1493fd3be406"],
+
+Cell[BoxData[
+ FormBox[
+  FractionBox["1", "2"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.9582968608185883`*^9},
+ CellLabel->
+  "Out[247]=",ExpressionUUID->"a2c89e48-927e-d340-befc-fac5bcc4d06a"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"l", "^", 
+     RowBox[{"(", 
+      RowBox[{"d", "-", "1"}], ")"}]}], "/", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"l", "^", "2"}], "+", "Delta"}], ")"}], "^", "2"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "Infinity"}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.958298268061077*^9, 3.9582983090921917`*^9}},
+ CellLabel->
+  "In[248]:=",ExpressionUUID->"0960ab30-f21f-b049-a20e-7a3c941ddc88"],
+
+Cell[BoxData[
+ FormBox[
+  TemplateBox[{
+    RowBox[{
+      RowBox[{"-", 
+        FractionBox["1", "4"]}], " ", "\[Pi]", " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "2"}], ")"}], " ", 
+      SuperscriptBox["Delta", 
+       RowBox[{
+         FractionBox["d", "2"], "-", "2"}]], " ", 
+      RowBox[{"csc", "(", 
+        FractionBox[
+         RowBox[{"\[Pi]", " ", "d"}], "2"], ")"}]}], 
+    InterpretationBox[
+     DynamicModuleBox[{Typeset`open = False}, 
+      TemplateBox[{"Expression", 
+        StyleBox[
+         TagBox[
+          TooltipBox["\"condition\"", 
+           TagBox[
+            RowBox[{
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], "<", "4"}], "\[And]", 
+              RowBox[{"(", 
+                RowBox[{
+                  RowBox[{
+                    RowBox[{"Re", "(", "Delta", ")"}], "\[GreaterEqual]", 
+                    "0"}], "\[Or]", 
+                  RowBox[{"Delta", "\[NotElement]", 
+                    TemplateBox[{}, "Reals"]}]}], ")"}], "\[And]", 
+              RowBox[{
+                RowBox[{"d", " ", 
+                  RowBox[{"arg", "(", 
+                    FractionBox["1", "Delta"], ")"}]}], "\[LessEqual]", 
+                RowBox[{"2", " ", "\[Pi]"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], ">", "0"}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", 
+                  SqrtBox["Delta"], ")"}], ">", "0"}]}], Short[#, 7]& ]], 
+          Annotation[#, 
+           Short[
+            And[Re[$CellContext`d] < 4, 
+             Or[Re[$CellContext`Delta] >= 0, 
+              NotElement[$CellContext`Delta, Reals]], $CellContext`d 
+              Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > 0, 
+             Re[$CellContext`Delta^Rational[1, 2]] > 0], 7], "Tooltip"]& ], 
+         "IconizedCustomName", StripOnInput -> False], 
+        GridBox[{{
+           RowBox[{
+             TagBox["\"Head: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["And", "IconizedItem"]}]}, {
+           RowBox[{
+             TagBox["\"Byte count: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["1088", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+         "Column", 
+         GridBoxItemSize -> {
+          "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}], 
+        Dynamic[Typeset`open]}, "IconizedObject"]], 
+     And[Re[$CellContext`d] < 4, 
+      Or[Re[$CellContext`Delta] >= 0, 
+       NotElement[$CellContext`Delta, Reals]], $CellContext`d 
+       Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > 0, 
+      Re[$CellContext`Delta^Rational[1, 2]] > 0], SelectWithContents -> True, 
+     Selectable -> False]},
+   "ConditionalExpression"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.958298319532818*^9},
+ CellLabel->
+  "Out[248]=",ExpressionUUID->"cda414b2-d9a8-ea41-8b4c-7749d79b4ddf"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"-", "Pi"}], "/", "4"}], 
+    RowBox[{"(", 
+     RowBox[{"d", "-", "2"}], ")"}], 
+    RowBox[{"Delta", "^", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"d", "/", "2"}], "-", "2"}], ")"}]}], 
+    RowBox[{"Csc", "[", 
+     RowBox[{"Pi", " ", 
+      RowBox[{"d", "/", "2"}]}], "]"}], "I", " ", "2", " ", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"Pi", "^", 
+       RowBox[{"(", 
+        RowBox[{"d", "/", "2"}], ")"}]}], "/", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"2", "Pi"}], ")"}], "^", "d"}]}], "/", 
+     RowBox[{"Gamma", "[", 
+      RowBox[{"d", "/", "2"}], "]"}]}], 
+    RowBox[{
+     RowBox[{"lambda", "^", "2"}], "/", "2"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"d", ",", "4", ",", 
+     RowBox[{"-", "1"}]}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.958298323261894*^9, 3.958298388116287*^9}},
+ CellLabel->
+  "In[249]:=",ExpressionUUID->"f41470f8-2b66-5b49-b308-6ce65e7aee52"],
+
+Cell[BoxData[
+ FormBox[
+  InterpretationBox[
+   RowBox[{
+    RowBox[{"-", 
+     FractionBox[
+      RowBox[{"\[ImaginaryI]", " ", 
+       SuperscriptBox["lambda", "2"]}], 
+      RowBox[{"16", " ", 
+       SuperscriptBox["\[Pi]", "2"], " ", 
+       RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}]}]]}], "+", 
+    InterpretationBox[
+     RowBox[{"O", "(", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}], "0"], ")"}],
+     SeriesData[$CellContext`d, 4, {}, -1, 0, 1],
+     Editable->False]}],
+   SeriesData[$CellContext`d, 4, {Complex[0, 
+       Rational[-1, 16]] $CellContext`lambda^2 Pi^(-2)}, -1, 0, 1],
+   Editable->False], TraditionalForm]], "Output",
+ CellChangeTimes->{3.9582983884774647`*^9},
+ CellLabel->
+  "Out[249]=",ExpressionUUID->"306e34f2-b42c-ac49-bbb0-e065eba2b912"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"ClearAll", "[", "l", "]"}], "\[IndentingNewLine]", 
+ RowBox[{"DiracSimplify", "[", 
+  RowBox[{"DiracTrace", "[", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"GSD", "[", "l", "]"}], "+", "M"}], ")"}], ".", 
+    RowBox[{"GAD", "[", "5", "]"}], ".", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"GSD", "[", "l", "]"}], "+", "M"}], ")"}], ".", 
+    RowBox[{"GAD", "[", "5", "]"}], ".", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"GSD", "[", "l", "]"}], "+", "M"}], ")"}], ".", 
+    RowBox[{"GAD", "[", "5", "]"}], ".", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"GSD", "[", "l", "]"}], "+", "M"}], ")"}], ".", 
+    RowBox[{"GAD", "[", "5", "]"}]}], "]"}], "]"}]}], "Input",
+ CellChangeTimes->{{3.9582986148613167`*^9, 3.9582986864121094`*^9}},
+ CellLabel->
+  "In[250]:=",ExpressionUUID->"9972808c-f1cd-ae46-9e16-2df5f1c84f7b"],
+
+Cell[BoxData[
+ FormBox[
+  RowBox[{
+   RowBox[{"-", 
+    RowBox[{"8", " ", 
+     SuperscriptBox[
+      FormBox[
+       FormBox["l",
+        TraditionalForm],
+       TraditionalForm], "2"], " ", 
+     SuperscriptBox["M", "2"]}]}], "+", 
+   RowBox[{"4", " ", 
+    SuperscriptBox[
+     FormBox[
+      FormBox["l",
+       TraditionalForm],
+      TraditionalForm], "4"]}], "+", 
+   RowBox[{"4", " ", 
+    SuperscriptBox["M", "4"]}]}], TraditionalForm]], "Output",
+ CellChangeTimes->{3.958298687193388*^9},
+ CellLabel->
+  "Out[251]=",ExpressionUUID->"fe912f05-96ff-464f-abd8-6d1033f78873"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"l", "^", 
+     RowBox[{"(", 
+      RowBox[{"d", "+", "3"}], ")"}]}], "/", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"l", "^", "2"}], "+", "Delta"}], ")"}], "^", "4"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "Infinity"}], "}"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"l", "^", 
+     RowBox[{"(", 
+      RowBox[{"d", "+", "1"}], ")"}]}], "/", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"l", "^", "2"}], "+", "Delta"}], ")"}], "^", "4"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "Infinity"}], "}"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"l", "^", 
+     RowBox[{"(", 
+      RowBox[{"d", "-", "1"}], ")"}]}], "/", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"l", "^", "2"}], "+", "Delta"}], ")"}], "^", "4"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "Infinity"}], "}"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.9582988866315346`*^9, 3.958298928033613*^9}},
+ CellLabel->
+  "In[252]:=",ExpressionUUID->"cdf0ab63-04a3-bd42-a88f-c6cf9410170b"],
+
+Cell[BoxData[
+ FormBox[
+  TemplateBox[{
+    RowBox[{
+      RowBox[{"-", 
+        FractionBox["1", "96"]}], " ", "\[Pi]", " ", "d", " ", 
+      RowBox[{"(", 
+        RowBox[{
+          SuperscriptBox["d", "2"], "-", "4"}], ")"}], " ", 
+      SuperscriptBox["Delta", 
+       RowBox[{
+         FractionBox["d", "2"], "-", "2"}]], " ", 
+      RowBox[{"csc", "(", 
+        FractionBox[
+         RowBox[{"\[Pi]", " ", "d"}], "2"], ")"}]}], 
+    InterpretationBox[
+     DynamicModuleBox[{Typeset`open = False}, 
+      TemplateBox[{"Expression", 
+        StyleBox[
+         TagBox[
+          TooltipBox["\"condition\"", 
+           TagBox[
+            RowBox[{
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], "<", "4"}], "\[And]", 
+              RowBox[{"(", 
+                RowBox[{
+                  RowBox[{
+                    RowBox[{"Re", "(", "Delta", ")"}], "\[GreaterEqual]", 
+                    "0"}], "\[Or]", 
+                  RowBox[{"Delta", "\[NotElement]", 
+                    TemplateBox[{}, "Reals"]}]}], ")"}], "\[And]", 
+              RowBox[{
+                RowBox[{
+                  RowBox[{"(", 
+                    RowBox[{"d", "+", "4"}], ")"}], " ", 
+                  RowBox[{"arg", "(", 
+                    FractionBox["1", "Delta"], ")"}]}], "\[LessEqual]", 
+                RowBox[{"2", " ", "\[Pi]"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], ">", 
+                RowBox[{"-", "4"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", 
+                  SqrtBox["Delta"], ")"}], ">", "0"}]}], Short[#, 7]& ]], 
+          Annotation[#, 
+           Short[
+            And[Re[$CellContext`d] < 4, 
+             Or[Re[$CellContext`Delta] >= 0, 
+              NotElement[$CellContext`Delta, Reals]], (4 + $CellContext`d) 
+              Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > -4, 
+             Re[$CellContext`Delta^Rational[1, 2]] > 0], 7], "Tooltip"]& ], 
+         "IconizedCustomName", StripOnInput -> False], 
+        GridBox[{{
+           RowBox[{
+             TagBox["\"Head: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["And", "IconizedItem"]}]}, {
+           RowBox[{
+             TagBox["\"Byte count: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["1160", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+         "Column", 
+         GridBoxItemSize -> {
+          "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}], 
+        Dynamic[Typeset`open]}, "IconizedObject"]], 
+     And[Re[$CellContext`d] < 4, 
+      Or[Re[$CellContext`Delta] >= 0, 
+       NotElement[$CellContext`Delta, Reals]], (4 + $CellContext`d) 
+       Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > -4, 
+      Re[$CellContext`Delta^Rational[1, 2]] > 0], SelectWithContents -> True, 
+     Selectable -> False]},
+   "ConditionalExpression"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.9582989385792885`*^9},
+ CellLabel->
+  "Out[252]=",ExpressionUUID->"26f80ccd-053f-ec4f-916b-18f18fa997b9"],
+
+Cell[BoxData[
+ FormBox[
+  TemplateBox[{
+    RowBox[{
+      FractionBox["1", "96"], " ", "\[Pi]", " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}], " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "2"}], ")"}], " ", "d", " ", 
+      SuperscriptBox["Delta", 
+       RowBox[{
+         FractionBox["d", "2"], "-", "3"}]], " ", 
+      RowBox[{"csc", "(", 
+        FractionBox[
+         RowBox[{"\[Pi]", " ", "d"}], "2"], ")"}]}], 
+    InterpretationBox[
+     DynamicModuleBox[{Typeset`open = False}, 
+      TemplateBox[{"Expression", 
+        StyleBox[
+         TagBox[
+          TooltipBox["\"condition\"", 
+           TagBox[
+            RowBox[{
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], "<", "6"}], "\[And]", 
+              RowBox[{"(", 
+                RowBox[{
+                  RowBox[{
+                    RowBox[{"Re", "(", "Delta", ")"}], "\[GreaterEqual]", 
+                    "0"}], "\[Or]", 
+                  RowBox[{"Delta", "\[NotElement]", 
+                    TemplateBox[{}, "Reals"]}]}], ")"}], "\[And]", 
+              RowBox[{
+                RowBox[{
+                  RowBox[{"(", 
+                    RowBox[{"d", "+", "2"}], ")"}], " ", 
+                  RowBox[{"arg", "(", 
+                    FractionBox["1", "Delta"], ")"}]}], "\[LessEqual]", 
+                RowBox[{"2", " ", "\[Pi]"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], ">", 
+                RowBox[{"-", "2"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", 
+                  SqrtBox["Delta"], ")"}], ">", "0"}]}], Short[#, 7]& ]], 
+          Annotation[#, 
+           Short[
+            And[Re[$CellContext`d] < 6, 
+             Or[Re[$CellContext`Delta] >= 0, 
+              NotElement[$CellContext`Delta, Reals]], (2 + $CellContext`d) 
+              Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > -2, 
+             Re[$CellContext`Delta^Rational[1, 2]] > 0], 7], "Tooltip"]& ], 
+         "IconizedCustomName", StripOnInput -> False], 
+        GridBox[{{
+           RowBox[{
+             TagBox["\"Head: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["And", "IconizedItem"]}]}, {
+           RowBox[{
+             TagBox["\"Byte count: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["1160", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+         "Column", 
+         GridBoxItemSize -> {
+          "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}], 
+        Dynamic[Typeset`open]}, "IconizedObject"]], 
+     And[Re[$CellContext`d] < 6, 
+      Or[Re[$CellContext`Delta] >= 0, 
+       NotElement[$CellContext`Delta, Reals]], (2 + $CellContext`d) 
+       Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > -2, 
+      Re[$CellContext`Delta^Rational[1, 2]] > 0], SelectWithContents -> True, 
+     Selectable -> False]},
+   "ConditionalExpression"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.9582989487176895`*^9},
+ CellLabel->
+  "Out[253]=",ExpressionUUID->"44974fa9-0508-8e40-bfcf-45de3cc5e934"],
+
+Cell[BoxData[
+ FormBox[
+  TemplateBox[{
+    RowBox[{
+      RowBox[{"-", 
+        FractionBox["1", "96"]}], " ", "\[Pi]", " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "6"}], ")"}], " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}], " ", 
+      RowBox[{"(", 
+        RowBox[{"d", "-", "2"}], ")"}], " ", 
+      SuperscriptBox["Delta", 
+       RowBox[{
+         FractionBox["d", "2"], "-", "4"}]], " ", 
+      RowBox[{"csc", "(", 
+        FractionBox[
+         RowBox[{"\[Pi]", " ", "d"}], "2"], ")"}]}], 
+    InterpretationBox[
+     DynamicModuleBox[{Typeset`open = False}, 
+      TemplateBox[{"Expression", 
+        StyleBox[
+         TagBox[
+          TooltipBox["\"condition\"", 
+           TagBox[
+            RowBox[{
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], "<", "8"}], "\[And]", 
+              RowBox[{"(", 
+                RowBox[{
+                  RowBox[{
+                    RowBox[{"Re", "(", "Delta", ")"}], "\[GreaterEqual]", 
+                    "0"}], "\[Or]", 
+                  RowBox[{"Delta", "\[NotElement]", 
+                    TemplateBox[{}, "Reals"]}]}], ")"}], "\[And]", 
+              RowBox[{
+                RowBox[{"d", " ", 
+                  RowBox[{"arg", "(", 
+                    FractionBox["1", "Delta"], ")"}]}], "\[LessEqual]", 
+                RowBox[{"2", " ", "\[Pi]"}]}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", "d", ")"}], ">", "0"}], "\[And]", 
+              RowBox[{
+                RowBox[{"Re", "(", 
+                  SqrtBox["Delta"], ")"}], ">", "0"}]}], Short[#, 7]& ]], 
+          Annotation[#, 
+           Short[
+            And[Re[$CellContext`d] < 8, 
+             Or[Re[$CellContext`Delta] >= 0, 
+              NotElement[$CellContext`Delta, Reals]], $CellContext`d 
+              Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > 0, 
+             Re[$CellContext`Delta^Rational[1, 2]] > 0], 7], "Tooltip"]& ], 
+         "IconizedCustomName", StripOnInput -> False], 
+        GridBox[{{
+           RowBox[{
+             TagBox["\"Head: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["And", "IconizedItem"]}]}, {
+           RowBox[{
+             TagBox["\"Byte count: \"", "IconizedLabel"], "\[InvisibleSpace]", 
+             TagBox["1088", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+         "Column", 
+         GridBoxItemSize -> {
+          "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}], 
+        Dynamic[Typeset`open]}, "IconizedObject"]], 
+     And[Re[$CellContext`d] < 8, 
+      Or[Re[$CellContext`Delta] >= 0, 
+       NotElement[$CellContext`Delta, Reals]], $CellContext`d 
+       Arg[$CellContext`Delta^(-1)] <= 2 Pi, Re[$CellContext`d] > 0, 
+      Re[$CellContext`Delta^Rational[1, 2]] > 0], SelectWithContents -> True, 
+     Selectable -> False]},
+   "ConditionalExpression"], TraditionalForm]], "Output",
+ CellChangeTimes->{3.9582989584751816`*^9},
+ CellLabel->
+  "Out[254]=",ExpressionUUID->"915e483c-4a2d-d641-a7aa-4b57e088cdfe"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"-", "Pi"}], "/", "96"}], " ", "d", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"d", "^", "2"}], "-", "4"}], ")"}], 
+    RowBox[{"Delta", "^", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"d", "/", "2"}], "-", "2"}], ")"}]}], 
+    RowBox[{"Csc", "[", 
+     RowBox[{"Pi", " ", 
+      RowBox[{"d", "/", "2"}]}], "]"}], "2", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"Pi", "^", 
+       RowBox[{"(", 
+        RowBox[{"d", "/", "2"}], ")"}]}], "/", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"2", "Pi"}], ")"}], "^", "d"}]}], "/", 
+     RowBox[{"Gamma", "[", 
+      RowBox[{"d", "/", "2"}], "]"}]}], 
+    RowBox[{"(", 
+     RowBox[{"-", "I"}], ")"}], "4", 
+    RowBox[{"g", "^", "4"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"d", ",", "4", ",", 
+     RowBox[{"-", "1"}]}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.958299046670042*^9, 3.958299138429207*^9}, {
+  3.958299219657587*^9, 3.958299219794386*^9}},
+ CellLabel->
+  "In[257]:=",ExpressionUUID->"49f78366-a62a-ba45-aa39-ac82e25595ec"],
+
+Cell[BoxData[
+ FormBox[
+  InterpretationBox[
+   RowBox[{
+    FractionBox[
+     RowBox[{"\[ImaginaryI]", " ", 
+      SuperscriptBox["g", "4"]}], 
+     RowBox[{"2", " ", 
+      SuperscriptBox["\[Pi]", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{"d", "-", "4"}], ")"}]}]], "+", 
+    InterpretationBox[
+     RowBox[{"O", "(", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"d", "-", "4"}], ")"}], "0"], ")"}],
+     SeriesData[$CellContext`d, 4, {}, -1, 0, 1],
+     Editable->False]}],
+   SeriesData[$CellContext`d, 4, {Complex[0, 
+       Rational[1, 2]] $CellContext`g^4 Pi^(-2)}, -1, 0, 1],
+   Editable->False], TraditionalForm]], "Output",
+ CellChangeTimes->{{3.958299134342684*^9, 3.958299138923752*^9}, 
+   3.9582992202014294`*^9},
+ CellLabel->
+  "Out[257]=",ExpressionUUID->"9c49463f-89d2-e344-ad2b-d2d06fda18de"]
+}, Open  ]]
+},
+WindowSize->{569.25, 618.75},
+WindowMargins->{{-585.75, Automatic}, {30, Automatic}},
+FrontEndVersion->"14.2 for Microsoft Windows (64-bit) (2024\:5e7412\:670826\
+\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"d49bc328-48ba-8345-b970-595d103bad93"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[1482, 35, 381, 9, 66, "Input",ExpressionUUID->"65df6d69-a32e-8649-a0f8-166c6dbed004"],
+Cell[CellGroupData[{
+Cell[1888, 48, 326, 6, 39, "Print",ExpressionUUID->"b3ab23af-e11f-1547-a83d-4db45e875df6"],
+Cell[2217, 56, 346, 6, 39, "Print",ExpressionUUID->"b750eb8e-ae14-5c45-a16b-11aa4c217105"],
+Cell[2566, 64, 543, 14, 22, "Print",ExpressionUUID->"9a91b87b-a80c-bb49-85e4-7efe731c99d9"],
+Cell[3112, 80, 346, 6, 39, "Print",ExpressionUUID->"124b2813-1067-364e-bea3-c5578d405f66"],
+Cell[3461, 88, 667, 16, 22, "Print",ExpressionUUID->"27bcfd3f-475c-ff4c-942c-69dc422ea414"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4177, 110, 250, 5, 47, "Input",ExpressionUUID->"7a16733d-22d7-8243-bafc-ddeb5ee2c96d"],
+Cell[CellGroupData[{
+Cell[4452, 119, 1286, 29, 217, "Print",ExpressionUUID->"3ba5e8ad-ffc0-5145-b702-a16dd5cdb064"],
+Cell[5741, 150, 3632, 96, 73, "Print",ExpressionUUID->"c4ac5ecb-ca1f-464c-b47a-770252d46bcf"],
+Cell[9376, 248, 339, 7, 48, "Print",ExpressionUUID->"16691336-c9ab-7141-b35a-3083072c8945"],
+Cell[9718, 257, 385, 9, 48, "Print",ExpressionUUID->"40942206-b01f-284a-9d96-a8b871d6b937"]
+}, Open  ]],
+Cell[10118, 269, 766, 15, 43, "Message",ExpressionUUID->"f2ec3066-67cb-eb4a-9c7c-d56c1cfdaf98"],
+Cell[10887, 286, 764, 15, 43, "Message",ExpressionUUID->"a3d47efb-4699-2940-b37d-ec0d53110304"],
+Cell[CellGroupData[{
+Cell[11676, 305, 1939, 55, 62, "Print",ExpressionUUID->"70f0a40c-14d5-4048-82c8-ea3975d3151a"],
+Cell[13618, 362, 279, 6, 26, "Print",ExpressionUUID->"130be6d8-cc59-db4e-8fe2-45eb7d1bdfcf"],
+Cell[13900, 370, 313, 7, 48, "Print",ExpressionUUID->"b2f4945b-2797-2249-848c-100c5daaed75"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[14262, 383, 1122, 26, 85, "Input",ExpressionUUID->"d26dd2f6-0c24-a54f-92d2-1c0944500efe"],
+Cell[15387, 411, 1603, 56, 31, "Output",ExpressionUUID->"8996deda-39de-524a-91e6-97862de18658"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[17027, 472, 984, 29, 47, "Input",ExpressionUUID->"1ee7893e-6189-8e4f-847c-e97371202289"],
+Cell[18014, 503, 3029, 71, 55, "Output",ExpressionUUID->"ccee0f8c-bc60-a444-ba1f-57f18bf56ec6"],
+Cell[21046, 576, 2983, 71, 55, "Output",ExpressionUUID->"29be28d9-b57a-1347-8591-e773351a9b39"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[24066, 652, 2079, 62, 123, "Input",ExpressionUUID->"35f04b81-d889-9c48-9c1c-8b38aea1139a"],
+Cell[26148, 716, 1344, 36, 52, "Output",ExpressionUUID->"51dc9304-658e-3c4f-8b5b-e21614f4303d"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[27529, 757, 414, 11, 28, "Input",ExpressionUUID->"16282669-19af-474f-8466-5917da22022e"],
+Cell[27946, 770, 202, 5, 46, "Output",ExpressionUUID->"5a800bce-8c50-8046-a163-2da225fe7d58"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[28185, 780, 541, 15, 28, "Input",ExpressionUUID->"5d33bbba-b572-a547-8fc0-12b257908e53"],
+Cell[28729, 797, 951, 27, 78, "Output",ExpressionUUID->"41cec8c4-422d-0b41-a2cf-d023ecb8ec10"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[29717, 829, 1048, 30, 47, "Input",ExpressionUUID->"771d0910-b05d-7748-9d23-f3a318bc4ef8"],
+Cell[30768, 861, 903, 25, 49, "Output",ExpressionUUID->"d6c86429-ec59-4e45-abb2-683370e27850"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[31708, 891, 625, 16, 47, "Input",ExpressionUUID->"4e98234d-82f3-c746-a6ef-719c0d4b2a1d"],
+Cell[32336, 909, 649, 22, 31, "Output",ExpressionUUID->"52371a50-ee2b-c646-aa4d-6d48a305eee0"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[33022, 936, 1240, 40, 66, "Input",ExpressionUUID->"8e4044e8-17b0-204f-bc24-85dc94987f40"],
+Cell[34265, 978, 1408, 43, 51, "Output",ExpressionUUID->"2debc980-133f-8b41-8095-479026291abc"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[35710, 1026, 1253, 27, 66, "Input",ExpressionUUID->"cea72aa6-3311-a349-8db9-8010f3fb4b5e"],
+Cell[36966, 1055, 2193, 74, 31, "Output",ExpressionUUID->"85c57210-3d3e-ab48-b08d-0dd36d05eeac"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[39196, 1134, 931, 28, 47, "Input",ExpressionUUID->"8bbab962-b42d-6146-9fb0-0eb70675db39"],
+Cell[40130, 1164, 3071, 73, 55, "Output",ExpressionUUID->"87090694-a82e-fc4e-8d5d-d42bddf41011"],
+Cell[43204, 1239, 2975, 71, 55, "Output",ExpressionUUID->"ca383202-987c-a141-ba47-4cb4de98826e"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[46216, 1315, 1035, 34, 47, "Input",ExpressionUUID->"969a5ce8-41a1-484a-bd66-21298105e8b2"],
+Cell[47254, 1351, 748, 22, 51, "Output",ExpressionUUID->"bd0c17f3-4eb1-6b42-afc8-dfe90e984b7d"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[48039, 1378, 447, 12, 28, "Input",ExpressionUUID->"54cec28a-e9fc-704b-8a95-1493fd3be406"],
+Cell[48489, 1392, 204, 5, 46, "Output",ExpressionUUID->"a2c89e48-927e-d340-befc-fac5bcc4d06a"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[48730, 1402, 514, 15, 28, "Input",ExpressionUUID->"0960ab30-f21f-b049-a20e-7a3c941ddc88"],
+Cell[49247, 1419, 2932, 70, 55, "Output",ExpressionUUID->"cda414b2-d9a8-ea41-8b4c-7749d79b4ddf"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[52216, 1494, 998, 32, 47, "Input",ExpressionUUID->"f41470f8-2b66-5b49-b308-6ce65e7aee52"],
+Cell[53217, 1528, 820, 24, 51, "Output",ExpressionUUID->"306e34f2-b42c-ac49-bbb0-e065eba2b912"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[54074, 1557, 872, 23, 85, "Input",ExpressionUUID->"9972808c-f1cd-ae46-9e16-2df5f1c84f7b"],
+Cell[54949, 1582, 582, 21, 50, "Output",ExpressionUUID->"fe912f05-96ff-464f-abd8-6d1033f78873"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[55568, 1608, 1244, 39, 66, "Input",ExpressionUUID->"cdf0ab63-04a3-bd42-a88f-c6cf9410170b"],
+Cell[56815, 1649, 3103, 74, 55, "Output",ExpressionUUID->"26f80ccd-053f-ec4f-916b-18f18fa997b9"],
+Cell[59921, 1725, 3113, 74, 55, "Output",ExpressionUUID->"44974fa9-0508-8e40-bfcf-45de3cc5e934"],
+Cell[63037, 1801, 3067, 74, 55, "Output",ExpressionUUID->"915e483c-4a2d-d641-a7aa-4b57e088cdfe"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[66141, 1880, 1095, 35, 47, "Input",ExpressionUUID->"49f78366-a62a-ba45-aa39-ac82e25595ec"],
+Cell[67239, 1917, 830, 24, 51, "Output",ExpressionUUID->"9c49463f-89d2-e344-ad2b-d2d06fda18de"]
+}, Open  ]]
+}
+]
+*)
+
